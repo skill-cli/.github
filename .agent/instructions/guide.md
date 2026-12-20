@@ -11,7 +11,7 @@ Read `README.md` first.
   local workflows are thin callers.
 - `profile/README.md` and `.github/assets/social-preview/social-preview.png`
   are generated locally with the `github-readme-design` toolchain. Follow the
-  [renderer commands](https://github.com/showxu/skills/blob/master/skills/github-readme-design/references/renderers.md)
+  renderer commands
   and `README.md`; commit inputs and outputs together.
 - Keep catalog membership equal to the organization's public, non-archived,
   non-fork repositories except `.github`. Every catalog `about` must equal the
