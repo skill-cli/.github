@@ -258,7 +258,7 @@ change, which renderers merge over the base.
 Each repository commits its card at
 `.github/assets/social-preview/social-preview.png`. Render and check the card
 locally from this file using the
-[toolchain commands](https://github.com/showxu/skills/blob/master/skills/github-readme-design/references/renderers.md).
+toolchain commands.
 
 ## Do's and Don'ts
 

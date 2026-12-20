@@ -72,7 +72,7 @@ explicit catalog revision.
 ## Local validation
 
 Use the `github-readme-design`
-[local rendering commands](https://github.com/showxu/skills/blob/master/skills/github-readme-design/references/renderers.md)
+local rendering commands
 to prepare the toolchain at a reviewed commit in the ignored
 `.build/presentation-toolchain` directory. Use the exact Node version from
 its `.node-version` and its locked dependencies. From this worktree:
@@ -122,7 +122,7 @@ download, dependency and review outputs when finished.
 ## Change the icon
 
 The icon is generated from the app icon entry in `DESIGN.md` by `app_icons.py`
-from the [apple-app-icon-design](https://github.com/showxu/skills/tree/master/skills/apple-app-icon-design)
+from the apple-app-icon-design
 skill. Native Liquid Glass rendering needs macOS with Xcode's Icon Composer
 and `rsvg-convert`.
 
