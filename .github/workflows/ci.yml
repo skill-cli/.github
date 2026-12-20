@@ -18,11 +18,11 @@ jobs:
   organization:
     permissions:
       contents: read
-    uses: agents-tools/github-workflows/.github/workflows/organization.yml@54a87dedc9c366977a48bc03c98cfd951cc5f66d
+    uses: agents-tools/github-workflows/.github/workflows/organization.yml@c43c31fcb6dbe8fbde9bfc72621951ac741d784d
     with:
       organization: skill-cli
       declaration-repository: agents-tools/.github
-      declaration-revision: 8ec96bb15f13cd086e3eb4ffa9a1a86dcdb5bc0d
+      declaration-revision: 6f90f1675c7fa8431c5bc9b2d9928471eb9e6ce7
       catalog-repository: ${{ github.repository }}
       catalog-revision: ${{ github.sha }}
       mode: public
