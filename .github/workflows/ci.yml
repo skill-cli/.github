@@ -22,7 +22,7 @@ jobs:
     with:
       organization: skill-cli
       declaration-repository: kagome-sh/.github
-      declaration-revision: a4a39729d01d26dd4c165de37f7a46d142566898
+      declaration-revision: 2603a1e9b25410a4b0ea9a82cc910cbd7104efc8
       catalog-repository: ${{ github.repository }}
       catalog-revision: ${{ github.sha }}
       mode: public
