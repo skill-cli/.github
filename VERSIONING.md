@@ -1,9 +1,9 @@
 # Versioning
 
-The agents family [VERSIONING](https://github.com/agents-tools/.github/blob/master/VERSIONING.md)
+The Kagome family [VERSIONING](https://github.com/kagome-sh/.github/blob/master/VERSIONING.md)
 applies to skill-cli. It owns version selection, dependency order, release
 notes, signed immutable tags and publication. The
-[family maintenance declaration](https://github.com/agents-tools/.github/blob/master/MAINTENANCE.md) lists skill-cli's required
+[family maintenance declaration](https://github.com/kagome-sh/.github/blob/master/MAINTENANCE.md) lists skill-cli's required
 contexts and tag protection patterns.
 
 | Repository | Version source | Release tag | Release owner/checklist |

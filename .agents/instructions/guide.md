@@ -7,10 +7,10 @@ Read `README.md` first.
 
 - This repository owns organization data, generated assets and documents.
   Reusable workflows and checkers live in
-  [agents-tools/github-workflows](https://github.com/agents-tools/github-workflows);
+  [kagome-sh/github-workflows](https://github.com/kagome-sh/github-workflows);
   local workflows are thin callers.
 - `profile/README.md` and `.github/assets/social-preview/social-preview.png`
-  are generated locally with the `github-readme-design` toolchain. Follow the
+  are generated locally with the organization presentation toolchain. Follow the
   renderer commands
   and `README.md`; commit inputs and outputs together.
 - Keep catalog membership equal to the organization's public, non-archived,
@@ -18,7 +18,7 @@ Read `README.md` first.
   live repository description, including `organization.about` for `.github`.
   The shared organization checker verifies membership and About text.
 - Settings, rulesets and required checks are declared in
-  [agents-tools/.github MAINTENANCE](https://github.com/agents-tools/.github/blob/master/MAINTENANCE.md).
+  [kagome-sh/.github MAINTENANCE](https://github.com/kagome-sh/.github/blob/master/MAINTENANCE.md).
   The organization caller pins that declaration separately from its workflow
   implementation and reads this repository's catalog at the commit under test.
   Required checks here are `policy / policy` and `check`.

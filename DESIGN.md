@@ -139,7 +139,7 @@ This file follows Google's [DESIGN.md format](https://github.com/google-labs-cod
 explain intent and cite token names instead of values. Lint this file locally
 with the official `@google/design.md` parser through the toolchain; validation
 requires zero errors and zero warnings.
-`github-readme-design`'s toolchain renders terminal demos, social previews and
+The organization presentation toolchain renders terminal demos, social previews and
 the organization profiles from these tokens through the same parser. Change a
 token, then regenerate every output that reads it.
 
@@ -202,7 +202,7 @@ sentence wraps.
 
 The public profile (`profile/README.md`) and the member dashboard in the
 private `.github-private` repository are rendered locally by
-`github-readme-design`'s toolchain from `profile/catalog.json`. The dashboard
+the organization presentation toolchain from `profile/catalog.json`. The dashboard
 also supplies its member input and the accepted catalog revision. The umbrella mark is a
 `profile-header-icon` square on the public profile and a
 `profile-member-header-icon` square on the dashboard; repository icons use

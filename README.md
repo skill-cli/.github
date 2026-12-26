@@ -3,7 +3,7 @@
 Organization profile, brand and shared standards for
 [skill-cli](https://github.com/skill-cli).
 
-skill-cli follows the agents family [maintenance](MAINTENANCE.md) and
+skill-cli follows the Kagome family [maintenance](MAINTENANCE.md) and
 [versioning](VERSIONING.md) standards. GitHub uses the community files and
 issue/pull-request templates here as defaults for organization repositories
 that lack their own. `GOVERNANCE.md` is linked guidance. Members keep their own
@@ -31,10 +31,10 @@ workflow callers, CODEOWNERS, licenses and development notes.
 ## Organization checks
 
 Reusable workflows and checkers live in
-[agents-tools/github-workflows](https://github.com/agents-tools/github-workflows).
-The [organization workflow](https://github.com/agents-tools/github-workflows#organization-checks)
+[kagome-sh/github-workflows](https://github.com/kagome-sh/github-workflows).
+The [organization workflow](https://github.com/kagome-sh/github-workflows#organization-checks)
 reads skill-cli's settings, rulesets and required checks from
-[agents-tools/.github MAINTENANCE](https://github.com/agents-tools/.github/blob/master/MAINTENANCE.md).
+[kagome-sh/.github MAINTENANCE](https://github.com/kagome-sh/.github/blob/master/MAINTENANCE.md).
 This repository supplies `profile/catalog.json` at the commit under test.
 The caller pins the workflow implementation and declaration independently to
 full commit SHAs.
@@ -71,8 +71,7 @@ explicit catalog revision.
 
 ## Local validation
 
-Use the `github-readme-design`
-local rendering commands
+Use the organization presentation toolchain's local rendering commands
 to prepare the toolchain at a reviewed commit in the ignored
 `.build/presentation-toolchain` directory. Use the exact Node version from
 its `.node-version` and its locked dependencies. From this worktree:

@@ -1,6 +1,6 @@
 # Maintenance
 
-The agents family [MAINTENANCE](https://github.com/agents-tools/.github/blob/master/MAINTENANCE.md)
+The Kagome family [MAINTENANCE](https://github.com/kagome-sh/.github/blob/master/MAINTENANCE.md)
 applies to every skill-cli repository. It owns change flow, signing, settings,
 review and dependencies. [VERSIONING.md](VERSIONING.md) records skill-cli's
 release values; [DESIGN.md](DESIGN.md) owns its identity.
@@ -8,9 +8,9 @@ release values; [DESIGN.md](DESIGN.md) owns its identity.
 ## Members
 
 skill-cli's settings, rulesets and required checks are declared in
-[agents-tools/.github MAINTENANCE](https://github.com/agents-tools/.github/blob/master/MAINTENANCE.md)
+[kagome-sh/.github MAINTENANCE](https://github.com/kagome-sh/.github/blob/master/MAINTENANCE.md)
 and checked by the shared
-[organization workflow](https://github.com/agents-tools/github-workflows#organization-checks).
+[organization workflow](https://github.com/kagome-sh/github-workflows#organization-checks).
 That declaration covers `skill-cli/.github`, `.github-private`, `cli`,
 `homebrew-tap` and `skill-cli.github.io`. This repository supplies the catalog
 and organization description in `profile/catalog.json`.
@@ -39,6 +39,6 @@ Legacy release tag exceptions are listed in [VERSIONING.md](VERSIONING.md#legacy
 
 **Deferred: Codex code review.** skill-cli organization connection, repository
 selection and automatic review verification remain deferred under the
-[family advisory-review declaration](https://github.com/agents-tools/.github/blob/949521dde58022b6780ca7f566e5315f8fad826e/MAINTENANCE.md#advisory-review).
+[family advisory-review declaration](https://github.com/kagome-sh/.github/blob/master/MAINTENANCE.md#advisory-review).
 Existing review receipts in `skill-cli/cli` do not establish organization-wide
 activation.
